@@ -1,0 +1,9 @@
+{
+  "name": "mongo-test",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0"
+  }
+}
