@@ -1,0 +1,52 @@
+<html>
+  <head>
+    <title>Pokemon Higher or Lower</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="main">
+      <h1>Pokemon Higher or Lower</h1>
+      <p class="streak">Streak: <span id="streak">0</span></p>
+
+      <div id="game">
+        <h2 id="question">Loading...</h2>
+
+        <!-- two cards to choose from -->
+        <div class="cards">
+          <div class="card">
+            <img id="imgA" />
+            <h3 id="nameA"></h3>
+            <p class="value" id="valueA"></p>
+            <button onclick="guess('a')">Pick this one?</button>
+          </div>
+
+          <span>VS</span>
+
+          <div class="card">
+            <img id="imgB" />
+            <h3 id="nameB"></h3>
+            <p class="value" id="valueB"></p>
+            <button onclick="guess('b')">Pick this one?</button>
+          </div>
+        </div>
+
+        <p id="message"></p>
+      </div>
+
+      <!-- game over screen -->
+      <div id="gameOver" style="display: none">
+        <h2>Game over</h2>
+        <p>Your streak: <span id="finalStreak"></span></p>
+        <input id="playerName" placeholder="Your name" />
+        <button onclick="saveScore()">Save score?</button>
+        <button class="secondary" onclick="playAgain()">Play again?</button>
+        <p id="saveMessage"></p>
+      </div>
+
+      <h2>Top 10</h2>
+      <ol id="leaderboard"></ol>
+    </div>
+  </body>
+</html>
