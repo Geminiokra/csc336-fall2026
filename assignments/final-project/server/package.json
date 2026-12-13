@@ -1,0 +1,12 @@
+{
+    "type": "module",
+    "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+    "dependencies": {
+        "dotenv": "^18.0.10",
+        "express": "^5.3.0",
+        "mongodb": "^7.10.0"
+    }
+}

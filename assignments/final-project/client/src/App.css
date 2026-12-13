@@ -1,0 +1,160 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #1e1b2e;
+  color: #eee;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.error {
+  background: #5c1f24;
+  border: 1px solid #e5484d;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-character-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  background: #2a2640;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.add-character-form h2 {
+  width: 100%;
+  margin: 0 0 8px;
+}
+
+input,
+button {
+  font: inherit;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #555;
+}
+
+input[type="number"] {
+  width: 70px;
+}
+
+button {
+  cursor: pointer;
+  background: #444;
+  color: #eee;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.party-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.character-card {
+  background: #2a2640;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.character-card.downed {
+  opacity: 0.6;
+  border: 2px solid #e5484d;
+}
+
+.card-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.card-header h2 {
+  margin: 0;
+}
+
+.class-name {
+  color: #aaa;
+  flex: 1;
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #999;
+}
+
+.hp-bar-wrapper {
+  margin: 12px 0;
+}
+
+.hp-bar {
+  height: 18px;
+  background: #111;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.hp-bar-fill {
+  height: 100%;
+  transition: width 0.4s ease, background-color 0.4s ease;
+}
+
+.hp-text {
+  font-size: 0.9em;
+  color: #ccc;
+}
+
+.hp-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.damage-btn {
+  background: #8b2328;
+}
+
+.heal-btn {
+  background: #2b6e34;
+}
+
+.inventory ul {
+  list-style: none;
+  padding: 0;
+}
+
+.inventory li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 1px solid #3a3555;
+}
+
+.inventory .empty {
+  color: #888;
+}
+
+.item-form {
+  display: flex;
+  gap: 6px;
+}
+
+.item-form input:first-child {
+  flex: 1;
+}
